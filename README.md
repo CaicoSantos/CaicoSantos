@@ -1,24 +1,32 @@
-## Bem-vindo(a) ao perfil do Caíco Santos 😁
+Bem-vindo(a) ao perfil do Caíco Santos 😁
 
- <div>
-   <a href="https://github.com/CaicoSantos">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CaicoSantos&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaicoSantos&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
+
+Focado em IA, automação e desenvolvimento. Estou construindo projetos reais para conquistar minha primeira oportunidade júnior em IA, automação ou desenvolvimento.
+
+Sobre mim:
+
+Estudando e construindo projetos de portfólio em IA e automação, aprendendo na prática
+Foco de estudo atual: n8n, Supabase e SQL, APIs REST e JSON, IA generativa aplicada e Python básico para chamadas de APIs
+Também estudando desenvolvimento com JavaScript, HTML e CSS
+Busco oportunidade júnior em IA, automação ou desenvolvimento
+
+Tecnologias e ferramentas:
+<br>
 <div style="display: inline_block"><br>
   <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
 </div>
- 
 <br>
- 
-### Pra conteúdo sobre programação me segue nas redes abaixo!
- 
-<div> 
-  
-  <a href="https://instagram.com/caico_sants" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:caicosanttos@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+IA e automação: n8n, Google Gemini, APIs REST, JSON
+
+Banco de dados: Supabase, SQL
+
+Desenvolvimento: JavaScript, HTML, CSS, Python (básico, para chamadas de APIs)
+
+
+Vamos nos conectar!
+Aberto a conexões, mentorias e oportunidades júnior em IA, automação e desenvolvimento.
+<div>
   <a href="https://linkedin.com/in/ca%C3%ADco-santos/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
