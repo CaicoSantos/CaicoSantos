@@ -28,5 +28,5 @@ Desenvolvimento: JavaScript, HTML, CSS, Python (básico, para chamadas de APIs)
 Vamos nos conectar!
 Aberto a conexões, mentorias e oportunidades júnior em IA, automação e desenvolvimento.
 <div>
-  <a href="https://linkedin.com/in/ca%C3%ADco-santos/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+  <a href="https://linkedin.com/in/ca%C3%ADco-santos/" target="_blank">
 </div>
